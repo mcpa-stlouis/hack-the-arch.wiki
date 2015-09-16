@@ -10,6 +10,8 @@ ToDo:
 * settings - color picker, date chooser
 * Add auto-generated e-mail edit in settings
 * dynamically include title of competition in email
+* Add stats view visible in admin console showing various stats
+* Styling - clean up styling throughout site
 
 Brought to you by:
 ------------------
