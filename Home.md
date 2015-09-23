@@ -5,8 +5,6 @@ We started this project to enable and inspire more Cyber Capture the Flag events
 ToDo:
 -----
 * TESTS!  -  Need to write functionality tests for app
-* Add Team search function in join teams view
-* admin - add existing hint and search in create/add hint view
 * settings - color picker, date chooser
 * Add auto-generated e-mail edit in settings
 * dynamically include title of competition in email
