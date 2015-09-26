@@ -4,12 +4,11 @@ We started this project to enable and inspire more Cyber Capture the Flag events
 
 ToDo:
 -----
-* TESTS!  -  Need to write functionality tests for app
-* settings - color picker, date chooser
+* Integration testing - Need to write more integration tests for app
+* settings - add date chooser
 * Add auto-generated e-mail edit in settings
 * dynamically include title of competition in email
 * Add stats view visible in admin console showing various stats
-* Styling - clean up styling throughout site
 
 Brought to you by:
 ------------------
