@@ -8,6 +8,10 @@ ToDo:
 * Add auto-generated e-mail edit in settings
 * dynamically include title of competition in email
 
+Contribute:
+-----------
+Want to add a new feature or fix a bug?  Check out a branch and submit working code with tests via pull request to merge into the 'dev' branch.
+
 Brought to you by:
 ------------------
 * [Cydefe](http://cydefe.com)
