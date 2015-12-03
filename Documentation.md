@@ -13,7 +13,7 @@ You have a couple of options for utilizing the image storage feature for problem
 
 **Payment via Stripe**
 ----------------------
-HackTheArch implements [Stripe](https://stripe.com) for your convenience in collecting payment for a competition.  By default, the API keys need to be stored in the database (which can be done in the admin console).  They can alternatively be configured to be stored in environment variables in `config/initializers/stripe.rb`.  If enabled, the amount to be charged is in one penny increments in USD (500 = $5.00).
+HackTheArch implements [Stripe](https://stripe.com) for your convenience in collecting payment for a competition.  By default, the API keys need to be stored in environment variables configurable in `config/initializers/stripe.rb`.  If enabled, the amount to be charged is in one penny increments in USD (500 = $5.00).
 
 **Secure Connection**
 ---------------------
