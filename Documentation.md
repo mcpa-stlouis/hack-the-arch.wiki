@@ -6,7 +6,7 @@ In this page we attempt to explain all of the little implementation and configur
 **Image File Storage**
 ----------------------
 You have a couple of options for utilizing the image storage feature for problems.  
-* You can link a problem directly in the image text using the html <img> tag
+* You can link a problem directly in the image text using the html `<img>` tag
 * You can use the built-in image uploader which can be configured as follows:
   - (Default setup) You can use Carrier-Wave and Google Cloud Storage which can be configured in `config/initializers/carrier_wave.rb`.  It's currently set to use environment variables with your Google Cloud Storage api keys which can be set in your cloud environment.
   - You can use an alternate uploader or store files locally by modifying the `app/uploaders/picture_uploader.rb` file.
