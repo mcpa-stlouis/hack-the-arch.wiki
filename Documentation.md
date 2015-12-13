@@ -1,5 +1,5 @@
 Application Specific Documentation
-===
+==================================
 
 In this page we attempt to explain all of the little implementation and configuration details in HackTheArch.  If you see something missing, let us know and we'll get it updated.
 
@@ -11,7 +11,7 @@ You have a couple of options for utilizing the image storage feature for problem
   - (Default setup) You can use Carrier-Wave and Google Cloud Storage which can be configured in `config/initializers/carrier_wave.rb`.  It's currently set to use environment variables with your Google Cloud Storage api keys which can be set in your cloud environment.
   - You can use an alternate uploader or store files locally by modifying the `app/uploaders/picture_uploader.rb` file.
 
-**Payment via Stripe**
+**Accept Payment via Stripe**
 ----------------------
 HackTheArch implements [Stripe](https://stripe.com) for your convenience in collecting payment for a competition.  By default, the API keys need to be stored in environment variables configurable in `config/initializers/stripe.rb`.  If enabled, the amount to be charged is in one penny increments in USD (500 = $5.00).
 
@@ -23,6 +23,6 @@ It is **highly** suggested that this application runs over a secure connection a
 ----------------------------------------
 HackTheArch is configured by default to log outbound e-mail messages (instead of sending them) unless running in a [Heroku](https://heroku.com) environment with the 'SendGrid' add-on active.  If SendGrid is active, then e-mails will be sent normally.  E-mail messages can be modified by modifying the files in the `app/mailers` directory.
 
-Gravatar:
----------
+**Gravatar**
+------------
 HackTheArch by default uses Gravatar for profile pictures.  This functionality is handled in `/app/helpers/users_helper.rb` and uses this link [http://gravatar.com/emails](http://gravatar.com/emails) to allow users to modify theirs.
