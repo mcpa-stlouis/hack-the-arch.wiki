@@ -6,7 +6,7 @@ ToDo:
 -----
 * Add auto-generated e-mail edit in settings
 * Dynamically include title of competition in email
-* More test coverage
+* More test coverage [here](hta.mcpa-stl.org/coverage/index.html)
 
 Contribute:
 -----------
