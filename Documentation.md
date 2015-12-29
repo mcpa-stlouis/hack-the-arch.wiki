@@ -21,6 +21,7 @@ You have a couple of options for utilizing the image storage feature for problem
 HackTheArch implements [Stripe](https://stripe.com) for your convenience in collecting payment for a competition.  The config file is at:`config/initializers/stripe.rb`, and the API keys are assigned to:
 * STRIPE_PUBLISHABLE_KEY
 * STRIPE_SECRET_KEY
+
 If enabled, the amount to be charged is in USD in one cent increments (500 = $5.00).  We have also included two coupon codes for offering discounts set at 50% and 100% off.  Leave the codes blank to disable them. 
 
 **Secure Connection**
