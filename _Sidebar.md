@@ -1,7 +1,8 @@
-[Home](https://github.com/mcpa-stlouis/hack-the-arch/wiki)
+## [Home](https://github.com/mcpa-stlouis/hack-the-arch/wiki)
+## [Docs](https://github.com/mcpa-stlouis/hack-the-arch/wiki/Documentation)
 
-Topics
-------
+### Topics
+----------
 * [Image File Storage](https://github.com/mcpa-stlouis/hack-the-arch/wiki/Documentation#image-file-storage)
 * [Stripe Payment](https://github.com/mcpa-stlouis/hack-the-arch/wiki/Documentation#accept-payment-via-stripe)
 * [SSL/HTTPS](https://github.com/mcpa-stlouis/hack-the-arch/wiki/Documentation#secure-connection)
