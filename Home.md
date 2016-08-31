@@ -3,6 +3,7 @@ Welcome to the HackTheArch wiki!
 We started this project to enable and inspire more Cyber Capture the Flag events!  If you'd like to help, please see the list below!  If you have any questions, contact a contributor below.
 
 ### Live demo hosted here: [https://hta-demo.mcpa-stl.org](https://hta-demo.mcpa-stl.org)
+### Slack channels here: [https://hack-the-arch.slack.com](https://hack-the-arch.slack.com)
 
 ToDo:
 -----
