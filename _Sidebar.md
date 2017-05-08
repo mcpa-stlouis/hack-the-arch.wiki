@@ -1,5 +1,6 @@
 ### [Home](https://github.com/mcpa-stlouis/hack-the-arch/wiki)
 ### [Docs](https://github.com/mcpa-stlouis/hack-the-arch/wiki/Documentation)
+### [Screenshots](https://github.com/mcpa-stlouis/hack-the-arch/wiki/Screenshots)
 
 Topics
 ------
