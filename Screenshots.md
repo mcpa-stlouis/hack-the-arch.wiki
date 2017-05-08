@@ -86,8 +86,6 @@
 
 ![Scoreboard](http://i.imgur.com/WY5KP7G.png)
 
-Author of this wiki page: [noraj1337](https://github.com/noraj1337)
-
 ## Log in
 
 ![log_in](http://i.imgur.com/kamq0uz.png)
@@ -95,3 +93,5 @@ Author of this wiki page: [noraj1337](https://github.com/noraj1337)
 ## Sign up
 
 ![Sign_up](http://i.imgur.com/Tu4XH2m.png)
+
+Author of this wiki page: [noraj1337](https://github.com/noraj1337)
