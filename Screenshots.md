@@ -94,4 +94,4 @@
 
 ![Sign_up](http://i.imgur.com/Tu4XH2m.png)
 
-Author of this wiki page: [noraj1337](https://github.com/noraj1337)
+Author of this wiki page: [noraj1337](https://github.com/noraj)
